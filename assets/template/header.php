@@ -8,9 +8,8 @@
     <link rel="stylesheet" href="../assets/vendor/fontawesome-free/css/all.min.css">
 </head>
 <body id="page-top">
-    <div class="wrapper">
+
+    <div id="wrapper">
+
         
-    </div>
     
-</body>
-</html>
